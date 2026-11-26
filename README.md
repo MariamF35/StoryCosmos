@@ -1,6 +1,7 @@
 # StoryCosmos
 
 A suite of visual storytelling writing environments that automatically visualize prose as you type.
+This application was made as an extension of the second phase of my IIITH's internship. 
 
 ## Versions
 
